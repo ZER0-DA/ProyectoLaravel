@@ -71,10 +71,10 @@ Solo debes cambiar 2–3 cositas y ya lo subes a GitHub.
 
 ## 🧑‍💻 Información del Estudiante
 - Nombre: Anthony Castillo
-- Correo: (coloca tu correo)
+- Correo: castilloanthony5215@gmail.com
 - Curso: Desarrollo Web VII
 - Instructor: Ing. Irina Fong
-- Fecha de ejecución: (coloca la fecha)
+- Fecha de ejecución: 15/04/2025
 
 ---
 
